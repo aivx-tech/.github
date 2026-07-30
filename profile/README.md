@@ -42,18 +42,6 @@ confiabilidade.
 | **Cabeamento estruturado** | Infraestrutura de comunicação robusta e preparada para expansão |
 
 
-## 📊 Em números
-
-<div align="center">
-
-| | Executado | Em andamento |
-|---|---|---|
-| **CFTV** | +350 pontos | +500 pontos |
-| **Fibra óptica** | +1000 km | +100 km |
-
-</div>
-
-
 ## 💠 Como trabalhamos
 
 - **Atuação ponta a ponta** - projeto, implantação e suporte em cada etapa da operação.
